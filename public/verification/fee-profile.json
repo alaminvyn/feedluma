@@ -1,0 +1,47 @@
+{
+  "version": 1,
+  "chainId": 4221,
+  "network": "Clarke",
+  "measuredAt": "2026-12-18T03:50:54.522Z",
+  "source_hashes": {
+    "adjudicator": "a26ae6ed89d44519c4863de53d73f6aee5bd7e32fb17fdaf4c533b5b8d8ed086",
+    "registry": "c23f146d7e71b2b94ea4badb5020bda8e9940eb1051ff5a70cb0f98db166a0bf"
+  },
+  "receipts": {
+    "bind_registry": [
+      "0xf66d5aeaa8da1a954904c694da7bc95268a9a16fc65be31545781a991cb321ff"
+    ],
+    "propose": [
+      "0x62e2f3368e84a6b539d801ae2d75ce9f7d638306e73fefa02f256198e1bc45fe"
+    ],
+    "receive_grant": [
+      "0x9cbe280f015949d8cdb6a03a7c5b4de677a8072a929a028e481a152cfd8a40ad"
+    ],
+    "activate": [
+      "0xb442362ec357cc08a3d8d30b8b95d43484b9ab4f736b3307d74951c07eaa940f"
+    ]
+  },
+  "methods": {
+    "propose": {
+      "leaderTimeunitsAllocation": "100",
+      "validatorTimeunitsAllocation": "200",
+      "executionBudgetPerRound": "1000100000000000",
+      "totalMessageFees": "4000000000010352",
+      "rotationsPerRound": "0"
+    },
+    "receive_grant": {
+      "leaderTimeunitsAllocation": "100",
+      "validatorTimeunitsAllocation": "200",
+      "executionBudgetPerRound": "1000000000000000",
+      "totalMessageFees": "0",
+      "rotationsPerRound": "3"
+    },
+    "activate": {
+      "leaderTimeunitsAllocation": "100",
+      "validatorTimeunitsAllocation": "200",
+      "executionBudgetPerRound": "1000000000000000",
+      "totalMessageFees": "0",
+      "rotationsPerRound": "0"
+    }
+  }
+}

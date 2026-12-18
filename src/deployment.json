@@ -1,0 +1,30 @@
+{
+  "adjudicator": {
+    "address": "0x99f27d023e152178391fc516057b4c8ee0eb65b2",
+    "evm": "0x17cab469fa940bc798ebae88967da0a4004659bcd88a648f307741080447338d",
+    "ic": "0x0c0b547c23e2cbdeb6b106be6ace5a0e6272de93bd56e3c0b8c216e74f6e094e"
+  },
+  "registry": {
+    "address": "0xdd85713cb9ea4f4a9ef242cb99aa3479fb50b9e3",
+    "evm": "0xb35c831012da8a06ce3f5324bed477819954dfd039a7e7dcbdd43888a930e05d",
+    "ic": "0xd32571007196780103627c49c2cdde569d7dfb5939c435f7ab7ba2120e28d55f"
+  },
+  "bind": {
+    "evm": "0x4f18e46a1bfdb97621ef0014f8608ed84081b2425a20443faa6b9140831ccd13",
+    "ic": "0xf66d5aeaa8da1a954904c694da7bc95268a9a16fc65be31545781a991cb321ff"
+  },
+  "electricityRetry": {
+    "evm": "0x431782531489256230ba891a2582af9078fbfdcbb4e1fd4fe51d4c7482634ed0",
+    "ic": "0x62e2f3368e84a6b539d801ae2d75ce9f7d638306e73fefa02f256198e1bc45fe"
+  },
+  "activation": {
+    "evm": "0x023cfd503d482ac0840f720bee68060b3244facea2601260e5916d8eeb7512d3",
+    "ic": "0xb442362ec357cc08a3d8d30b8b95d43484b9ab4f736b3307d74951c07eaa940f"
+  },
+  "grant": {
+    "ic": "0x9cbe280f015949d8cdb6a03a7c5b4de677a8072a929a028e481a152cfd8a40ad"
+  },
+  "settlement": {
+    "evm": "0x81a75d9499a71f9865c1b0712ffc46fe89922e446fd3c2cc11b0db181dd29bfa"
+  }
+}
